@@ -77,11 +77,21 @@ module.exports = {
     const day = parts.pop();
     const year = parts.pop();
     if (!fs.existsSync('input.txt')) {
+      const sessionFile = path.join(__dirname, '.aoc-session');
+      if (!fs.existsSync(sessionFile)) {
+        console.error('Missing .aoc-session in the Advent of Code project root.');
+        return;
+      }
+      const session = fs.readFileSync(sessionFile, 'utf8').trim();
+      if (!/^[a-fA-F0-9]{32,512}$/.test(session)) {
+        console.error('Invalid session value in .aoc-session.');
+        return;
+      }
 
       let url = 'https://adventofcode.com/' + year + '/day/' + parseInt(day) + '/input';
       axios.get(url, {
           headers: {
-            Cookie: "session=53616c7465645f5fe51a6944d6ffdd4002e43421609e29ab0fa0de087c7134a4b7df06d98bbe19d82ae70f49b99ce7008f0c2112d3e4784da740208e48343a02"
+            Cookie: `session=${session}`
           }
         })
         .then(response => {
