@@ -2,22 +2,22 @@ const utils = require('../../utils');
 const path = utils.readFile('input.txt')[0];
 
 const map = path.split("").reduce((acc, cur) => {
-    acc[cur] = (acc[cur] || 0) + 1;
-    return acc;
+  acc[cur] = (acc[cur] || 0) + 1;
+  return acc;
 }, {});
 const order = "roygbvroygbv";
 
 let current = 'r';
 let steps = 0;
 const distance = (newC) => {
-    const startPos = order.indexOf(current);
-    const endPos = order.substring(startPos + 1).indexOf(newC) + startPos + 1;
-    return endPos - startPos;
+  const startPos = order.indexOf(current);
+  const endPos = order.substring(startPos + 1).indexOf(newC) + startPos + 1;
+  return endPos - startPos;
 }
 
 path.split('').forEach(step => {
-    steps += distance(step);
-    current = step;
+  steps += distance(step);
+  current = step;
 })
 
 let answer1 = steps;
