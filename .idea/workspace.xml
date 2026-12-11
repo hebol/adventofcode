@@ -4,11 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4e293dce-da4d-41da-9845-97aa762ef830" name="Default Changelist" comment="7 klar, redo för 8">
-      <change afterPath="$PROJECT_DIR$/2026/08/input.txt" afterDir="false" />
+    <list default="true" id="4e293dce-da4d-41da-9845-97aa762ef830" name="Default Changelist" comment="8 klar, redo för 9">
+      <change afterPath="$PROJECT_DIR$/2026/09/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2026/10/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2026/10/main10.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2026/10/test.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AGENTS.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/2026/08/main08.js" beforeDir="false" afterPath="$PROJECT_DIR$/2026/08/main08.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/2026/08/test.txt" beforeDir="false" afterPath="$PROJECT_DIR$/2026/08/test.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2026/09/main09.js" beforeDir="false" afterPath="$PROJECT_DIR$/2026/09/main09.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2026/09/test.txt" beforeDir="false" afterPath="$PROJECT_DIR$/2026/09/test.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,61 +59,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1297546469085529" />
-      <entry key="MS500" value="2.089367264916182" />
-      <entry key="S2" value="2.712727135860836" />
-      <entry key="S5" value="2.932281942320259" />
-      <entry key="S10" value="3.3879312234434398" />
-      <entry key="S30" value="5.492921969835873" />
-      <entry key="S60" value="8.11095407191753" />
-      <entry key="M2" value="13.117806252696695" />
-      <entry key="M5" value="27.17948711434118" />
-      <entry key="M10" value="40.06283378412181" />
-      <entry key="M15" value="46.42730613264785" />
-      <entry key="M30" value="54.27887840834333" />
-      <entry key="H1" value="58.87811308617183" />
-      <entry key="H2" value="61.394667620960746" />
-      <entry key="H4" value="64.58410962519469" />
-      <entry key="D1" value="204.06724893569518" />
-      <entry key="W1" value="665.3268703955819" />
+      <entry key="MS100" value="1.0878313539587987" />
+      <entry key="MS500" value="2.0749039652802423" />
+      <entry key="S2" value="3.5516251301605934" />
+      <entry key="S5" value="4.345058786305774" />
+      <entry key="S10" value="5.223550267837159" />
+      <entry key="S30" value="9.326249759281675" />
+      <entry key="S60" value="14.514296669543882" />
+      <entry key="M2" value="23.29032008655111" />
+      <entry key="M5" value="40.71302834381841" />
+      <entry key="M10" value="53.422394117914315" />
+      <entry key="M15" value="59.18090213658335" />
+      <entry key="M30" value="65.96819147271412" />
+      <entry key="H1" value="69.81326271964276" />
+      <entry key="H2" value="71.88292299125095" />
+      <entry key="H4" value="74.13390563830333" />
+      <entry key="D1" value="179.5432881588901" />
+      <entry key="W1" value="680.6183253184386" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.552134257971934E-171" />
-      <entry key="S2" value="2.2476354814512517E-43" />
-      <entry key="S5" value="8.723494139227831E-18" />
-      <entry key="S10" value="2.9560782624082496E-9" />
-      <entry key="S30" value="0.0017605903610669776" />
-      <entry key="S60" value="0.08053919542422239" />
-      <entry key="M2" value="0.8099255268527186" />
-      <entry key="M5" value="4.142354903137347" />
-      <entry key="M10" value="7.514461310577513" />
-      <entry key="M15" value="9.219211917553192" />
-      <entry key="M30" value="11.34419611124924" />
-      <entry key="H1" value="12.597731810683554" />
-      <entry key="H2" value="13.28196728987079" />
-      <entry key="H4" value="13.858467632006523" />
-      <entry key="D1" value="34.0064538316268" />
-      <entry key="W1" value="110.83468831625719" />
+      <entry key="MS500" value="4.7443843995922646E-136" />
+      <entry key="S2" value="1.4758593373648669E-34" />
+      <entry key="S5" value="2.935066779690667E-14" />
+      <entry key="S10" value="1.71320365972599E-7" />
+      <entry key="S30" value="0.005554930346247213" />
+      <entry key="S60" value="0.07591487744653513" />
+      <entry key="M2" value="0.3257096282659238" />
+      <entry key="M5" value="1.0619935732068593" />
+      <entry key="M10" value="1.7378167746384394" />
+      <entry key="M15" value="2.0726723317821363" />
+      <entry key="M30" value="2.4865597821094827" />
+      <entry key="H1" value="2.729354702326758" />
+      <entry key="H2" value="2.865408405342468" />
+      <entry key="H4" value="3.182317151464955" />
+      <entry key="D1" value="20.435495330111387" />
+      <entry key="W1" value="103.7543721248663" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.062892638419921" />
-      <entry key="MS500" value="2.0553179951234166" />
-      <entry key="S2" value="2.7007936367245984" />
-      <entry key="S5" value="2.9257797152679537" />
-      <entry key="S10" value="3.378256471763504" />
-      <entry key="S30" value="5.480619457373806" />
-      <entry key="S60" value="8.174276662661848" />
-      <entry key="M2" value="13.896588724725383" />
-      <entry key="M5" value="31.274532509237805" />
-      <entry key="M10" value="47.536943599885966" />
-      <entry key="M15" value="55.61409192170856" />
-      <entry key="M30" value="65.60344991669675" />
-      <entry key="H1" value="71.46503306077207" />
-      <entry key="H2" value="74.67095572877155" />
-      <entry key="H4" value="78.43957109522613" />
-      <entry key="D1" value="238.07204537907108" />
-      <entry key="W1" value="776.1608023241128" />
+      <entry key="MS100" value="1.0421428143468192" />
+      <entry key="MS500" value="1.9424213543107194" />
+      <entry key="S2" value="3.2711031264654373" />
+      <entry key="S5" value="4.110984772798803" />
+      <entry key="S10" value="5.01846036055376" />
+      <entry key="S30" value="9.17098258593088" />
+      <entry key="S60" value="14.469668615990797" />
+      <entry key="M2" value="23.52725568838617" />
+      <entry key="M5" value="41.71892859402007" />
+      <entry key="M10" value="55.12489020797852" />
+      <entry key="M15" value="61.22784464337416" />
+      <entry key="M30" value="68.44060293867048" />
+      <entry key="H1" value="72.53518017514826" />
+      <entry key="H2" value="74.74451420477467" />
+      <entry key="H4" value="77.31423534846243" />
+      <entry key="D1" value="199.97760747694673" />
+      <entry key="W1" value="784.3719632207388" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -202,14 +206,8 @@
       <recent name="$PROJECT_DIR$/2022" />
     </key>
   </component>
-  <component name="RunManager" selected="Node.js.main08.js">
+  <component name="RunManager" selected="Node.js.main10.js">
     <configuration name="main04.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/04/main04.js" working-dir="$PROJECT_DIR$/2026/04">
-      <method v="2" />
-    </configuration>
-    <configuration name="main05.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/05/main05.js" working-dir="$PROJECT_DIR$/2026/05">
-      <method v="2" />
-    </configuration>
-    <configuration name="main06.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/06/main06.js" working-dir="$PROJECT_DIR$/2026/06">
       <method v="2" />
     </configuration>
     <configuration name="main07.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/07/main07.js" working-dir="$PROJECT_DIR$/2026/07">
@@ -218,20 +216,26 @@
     <configuration name="main08.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/08/main08.js" working-dir="$PROJECT_DIR$/2026/08">
       <method v="2" />
     </configuration>
+    <configuration name="main09.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/09/main09.js" working-dir="$PROJECT_DIR$/2026/09">
+      <method v="2" />
+    </configuration>
+    <configuration name="main10.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/10/main10.js" working-dir="$PROJECT_DIR$/2026/10">
+      <method v="2" />
+    </configuration>
     <list>
-      <item itemvalue="Node.js.main05.js" />
-      <item itemvalue="Node.js.main06.js" />
+      <item itemvalue="Node.js.main04.js" />
       <item itemvalue="Node.js.main07.js" />
       <item itemvalue="Node.js.main08.js" />
-      <item itemvalue="Node.js.main04.js" />
+      <item itemvalue="Node.js.main09.js" />
+      <item itemvalue="Node.js.main10.js" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Node.js.main10.js" />
+        <item itemvalue="Node.js.main09.js" />
         <item itemvalue="Node.js.main08.js" />
         <item itemvalue="Node.js.main07.js" />
         <item itemvalue="Node.js.main04.js" />
-        <item itemvalue="Node.js.main06.js" />
-        <item itemvalue="Node.js.main05.js" />
       </list>
     </recent_temporary>
   </component>
@@ -325,7 +329,7 @@
       <workItem from="1796216923669" duration="4446000" />
       <workItem from="1796363095870" duration="365000" />
       <workItem from="1796385239884" duration="19281000" />
-      <workItem from="1796758793124" duration="199000" />
+      <workItem from="1796758793124" duration="8833000" />
     </task>
     <task id="LOCAL−00070" summary="renamed files and some minor cleanup">
       <created>1638451772748</created>
@@ -621,7 +625,7 @@
       <option name="presentableId" value="LOCAL−00118" />
       <updated>1671365722152</updated>
     </task>
-    <option name="localTasksCounter" value="198" />
+    <option name="localTasksCounter" value="199" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -653,7 +657,6 @@
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
-    <MESSAGE value="Extracted MApper" />
     <MESSAGE value="Cleanup crew..." />
     <MESSAGE value="Cleanup crew...again!" />
     <MESSAGE value="Prettier map!" />
@@ -678,7 +681,8 @@
     <MESSAGE value="Ready 3 and prepare 4" />
     <MESSAGE value="5 och 6 klar, redo för 7" />
     <MESSAGE value="7 klar, redo för 8" />
-    <option name="LAST_COMMIT_MESSAGE" value="7 klar, redo för 8" />
+    <MESSAGE value="8 klar, redo för 9" />
+    <option name="LAST_COMMIT_MESSAGE" value="8 klar, redo för 9" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -693,6 +697,12 @@
           <url>file://$PROJECT_DIR$/2025/10/main10.js</url>
           <line>3</line>
           <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/Mapper.js</url>
+          <line>5</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="6" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
