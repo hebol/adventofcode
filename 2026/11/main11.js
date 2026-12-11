@@ -1,6 +1,5 @@
 const utils = require('../../utils');
-//let arrayList = utils.readFile('test.txt')
-utils.checkDataInputFileExists();
+let arrayList = utils.readFile('test.txt')
 
 let answer1 = -1;
 let answer2 = -1;
