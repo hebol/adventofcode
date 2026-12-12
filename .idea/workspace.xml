@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4e293dce-da4d-41da-9845-97aa762ef830" name="Default Changelist" comment="10 klar, redo för 11">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/2026/11/main11.js" beforeDir="false" afterPath="$PROJECT_DIR$/2026/11/main11.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -41,12 +42,12 @@
       <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
     </file-type-list>
   </component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/hebol/adventofcode.git&quot;,
-    &quot;accountId&quot;: &quot;8d161e7a-6008-4ba8-965a-c946469a198a&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/hebol/adventofcode.git",
+    "accountId": "ca31ca39-cbf0-4241-94f6-3d858993d2cf"
   }
-}</component>
+}]]></component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
@@ -125,64 +126,66 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Node.js.Mapper.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main01.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main02.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main03.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main04.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main05.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main06.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main07.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main08.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main09.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main10.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main11.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main12.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main13.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main14.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main15.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main16.js.executor&quot;: &quot;Debug&quot;,
-    &quot;Node.js.main17.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main18.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main19.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main20.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main21.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main22.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main23.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main24.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.main25.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.mainX.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.part2.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.test.js (1).executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.test.js (2).executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.test.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.test2.js (1).executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.test2.js.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;javascript.nodejs.core.library.configured.version&quot;: &quot;24.21.0&quot;,
-    &quot;javascript.nodejs.core.library.typings.version&quot;: &quot;24.19.4&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/martin/WebstormProjects/adventofcode/2026/06&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.sourceCode.JavaScript&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Node.js.Mapper.js.executor": "Run",
+    "Node.js.main01.js.executor": "Run",
+    "Node.js.main02.js.executor": "Run",
+    "Node.js.main03.js.executor": "Run",
+    "Node.js.main04.js.executor": "Run",
+    "Node.js.main05.js.executor": "Run",
+    "Node.js.main06.js.executor": "Run",
+    "Node.js.main07.js.executor": "Run",
+    "Node.js.main08.js.executor": "Run",
+    "Node.js.main09.js.executor": "Run",
+    "Node.js.main10.js.executor": "Run",
+    "Node.js.main11.js.executor": "Run",
+    "Node.js.main12.js.executor": "Run",
+    "Node.js.main13.js.executor": "Run",
+    "Node.js.main14.js.executor": "Run",
+    "Node.js.main15.js.executor": "Run",
+    "Node.js.main16.js.executor": "Debug",
+    "Node.js.main17.js.executor": "Run",
+    "Node.js.main18.js.executor": "Run",
+    "Node.js.main19.js.executor": "Run",
+    "Node.js.main20.js.executor": "Run",
+    "Node.js.main21.js.executor": "Run",
+    "Node.js.main22.js.executor": "Run",
+    "Node.js.main23.js.executor": "Run",
+    "Node.js.main24.js.executor": "Run",
+    "Node.js.main25.js.executor": "Run",
+    "Node.js.mainX.js.executor": "Run",
+    "Node.js.part2.js.executor": "Run",
+    "Node.js.test.js (1).executor": "Run",
+    "Node.js.test.js (2).executor": "Run",
+    "Node.js.test.js.executor": "Run",
+    "Node.js.test2.js (1).executor": "Run",
+    "Node.js.test2.js.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "javascript.nodejs.core.library.configured.version": "24.14.0",
+    "javascript.nodejs.core.library.typings.version": "24.19.5",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/Users/martin/WebstormProjects/adventofcode/2026/06",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.sourceCode.JavaScript",
+    "ts.external.directory.path": "/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/2026/06" />
@@ -200,6 +203,9 @@
     </key>
   </component>
   <component name="RunManager" selected="Node.js.main11.js">
+    <configuration name="main07.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/07/main07.js" working-dir="$PROJECT_DIR$/2026/07">
+      <method v="2" />
+    </configuration>
     <configuration name="main07.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/2026/07/main07.js" working-dir="$PROJECT_DIR$/2026/07">
       <method v="2" />
     </configuration>
@@ -235,7 +241,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10968.77" />
       </set>
     </attachedChunks>
   </component>
@@ -324,6 +330,7 @@
       <workItem from="1796385239884" duration="19281000" />
       <workItem from="1796758793124" duration="8833000" />
       <workItem from="1796971791816" duration="135000" />
+      <workItem from="1796992128028" duration="2640000" />
     </task>
     <task id="LOCAL−00070" summary="renamed files and some minor cleanup">
       <created>1638451772748</created>
